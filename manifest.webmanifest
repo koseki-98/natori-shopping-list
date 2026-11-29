@@ -1,0 +1,20 @@
+{
+  "name": "名取のお買い物 — チラシと買い物リスト",
+  "short_name": "名取お買い物",
+  "description": "宮城県名取市の地元店舗の最新チラシと店舗別買い物リストを管理する個人用アプリ",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F7F6F2",
+  "theme_color": "#1F3D36",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
