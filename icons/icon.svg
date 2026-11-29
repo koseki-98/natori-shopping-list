@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="名取のお買い物">
+  <rect width="512" height="512" rx="112" fill="#1F3D36"/>
+  <rect x="36" y="36" width="440" height="440" rx="84" fill="none" stroke="#F7F6F2" stroke-opacity="0.18" stroke-width="6"/>
+  <!-- Minimalist Japanese-modern shopping bag + leaf mark -->
+  <path d="M188 192V164C188 126 218 96 256 96C294 96 324 126 324 164V192" fill="none" stroke="#F7F6F2" stroke-width="22" stroke-linecap="round"/>
+  <path d="M128 192H384L362 396C359 416 342 430 322 430H190C170 430 153 416 150 396L128 192Z" fill="none" stroke="#F7F6F2" stroke-width="22" stroke-linejoin="round"/>
+  <path d="M214 316C214 276 246 252 296 252C296 302 272 334 232 334C224 334 218 331 214 328" fill="none" stroke="#D5B884" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M214 334L268 280" fill="none" stroke="#D5B884" stroke-width="14" stroke-linecap="round"/>
+</svg>
