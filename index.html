@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#1F3D36">
+  <meta name="description" content="宮城県名取市の地元店舗の最新チラシと店舗別買い物リストを管理する個人用Webアプリ">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="名取お買い物">
+  <title>名取のお買い物 — チラシと買い物リスト</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="./icons/icon.svg">
+  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <div>
+          <h1 class="brand-title">名取のお買い物</h1>
+          <p class="brand-subtitle">地元チラシと買い物メモ</p>
+        </div>
+      </div>
+      <div class="header-meta" id="header-meta" aria-live="polite"></div>
+    </div>
+  </header>
+
+  <main class="app-main">
+    <!-- タブ1: チラシ一覧 -->
+    <section id="view-flyers" class="tab-view is-active" aria-labelledby="tab-btn-flyers">
+      <div class="section-bar">
+        <div>
+          <h2 class="section-heading">最新のチラシ</h2>
+          <p class="updated-at" id="flyers-updated-at">読み込み中...</p>
+        </div>
+        <button type="button" class="btn-ghost" id="btn-reload-flyers" aria-label="チラシ情報を再読み込み">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12a9 9 0 1 1-2.64-6.36"/>
+            <polyline points="21 3 21 9 15 9"/>
+          </svg>
+          <span>更新</span>
+        </button>
+      </div>
+
+      <div id="flyers-status" class="status-message" role="status" hidden></div>
+      <div id="flyers-container" class="flyers-container"></div>
+    </section>
+
+    <!-- タブ2: 買い物リスト -->
+    <section id="view-shopping" class="tab-view" aria-labelledby="tab-btn-shopping" hidden>
+      <!-- 合計金額の概算カード -->
+      <div class="summary-card" aria-label="合計金額の概算">
+        <div class="summary-row">
+          <div>
+            <p class="summary-label">お買い物 概算合計</p>
+            <p class="summary-counts" id="summary-counts">残り 0 品 ／ 全 0 品</p>
+          </div>
+          <div class="summary-amounts">
+            <p class="summary-total" id="summary-total">¥0</p>
+            <p class="summary-sub" id="summary-remaining">未購入 ¥0</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 品目追加フォーム -->
+      <form id="add-item-form" class="add-form" novalidate>
+        <div class="form-row">
+          <label class="sr-only" for="item-name">買うもの</label>
+          <input
+            id="item-name"
+            name="name"
+            type="text"
+            class="input-field input-name"
+            placeholder="買うものを入力（例：牛乳、たまご）"
+            autocomplete="off"
+            required
+          >
+        </div>
+
+        <div class="form-row form-row-split">
+          <div class="field-group field-store">
+            <label class="field-label" for="item-store">店舗</label>
+            <select id="item-store" name="store" class="input-field select-field">
+              <option value="ヨークベニマル名取愛島店">ヨークベニマル名取愛島店</option>
+              <option value="ドラッグストアモリ名取愛島店">ドラッグストアモリ名取愛島店</option>
+              <option value="フレスコキクチ岩沼西店">フレスコキクチ岩沼西店</option>
+              <option value="フレスコキクチ岩沼東店">フレスコキクチ岩沼東店</option>
+              <option value="トライアル名取店">トライアル名取店</option>
+              <option value="伊藤チェーン">伊藤チェーン</option>
+              <option value="その他">その他</option>
+            </select>
+          </div>
+
+          <div class="field-group field-price">
+            <label class="field-label" for="item-price">単価（任意）</label>
+            <div class="price-input-wrap">
+              <span class="yen-prefix" aria-hidden="true">¥</span>
+              <input
+                id="item-price"
+                name="price"
+                type="number"
+                inputmode="numeric"
+                min="0"
+                step="1"
+                class="input-field input-price"
+                placeholder="0"
+              >
+            </div>
+          </div>
+        </div>
+
+        <button type="submit" class="btn-primary btn-add">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <line x1="12" y1="5" x2="12" y2="19"/>
+            <line x1="5" y1="12" x2="19" y2="12"/>
+          </svg>
+          <span>リストに追加</span>
+        </button>
+      </form>
+
+      <!-- リスト操作バー -->
+      <div class="list-toolbar" id="list-toolbar" hidden>
+        <p class="toolbar-hint">金額をタップすると単価を編集できます</p>
+        <button type="button" class="btn-text-danger" id="btn-clear-checked">購入済みを整理</button>
+      </div>
+
+      <!-- 店舗別グループ表示 -->
+      <div id="shopping-groups" class="shopping-groups"></div>
+    </section>
+  </main>
+
+  <!-- 単価編集モーダル（片手操作しやすいボトムシート） -->
+  <div id="price-modal" class="modal-backdrop" hidden>
+    <div class="modal-sheet" role="dialog" aria-modal="true" aria-labelledby="price-modal-title">
+      <div class="modal-handle" aria-hidden="true"></div>
+      <h3 class="modal-title" id="price-modal-title">単価を入力</h3>
+      <p class="modal-item-name" id="price-modal-item-name"></p>
+      <form id="price-modal-form" class="modal-form">
+        <div class="price-input-wrap price-input-large">
+          <span class="yen-prefix" aria-hidden="true">¥</span>
+          <input
+            id="price-modal-input"
+            type="number"
+            inputmode="numeric"
+            min="0"
+            step="1"
+            class="input-field input-price"
+            placeholder="未設定にする場合は空欄"
+          >
+        </div>
+        <div class="modal-actions">
+          <button type="button" class="btn-secondary" id="price-modal-cancel">キャンセル</button>
+          <button type="submit" class="btn-primary">保存する</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- 片手操作向け 下部固定ナビゲーション -->
+  <nav class="bottom-nav" aria-label="メインナビゲーション">
+    <button
+      type="button"
+      id="tab-btn-flyers"
+      class="nav-tab is-active"
+      data-tab="flyers"
+      aria-controls="view-flyers"
+      aria-selected="true"
+    >
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M4 5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v14l-4-2-4 2-4-2-4 2V5z"/>
+        <line x1="8" y1="8" x2="16" y2="8"/>
+        <line x1="8" y1="12" x2="13" y2="12"/>
+      </svg>
+      <span>チラシ</span>
+    </button>
+
+    <button
+      type="button"
+      id="tab-btn-shopping"
+      class="nav-tab"
+      data-tab="shopping"
+      aria-controls="view-shopping"
+      aria-selected="false"
+    >
+      <span class="nav-icon-wrap">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M6 7h12l-1 12a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2L6 7z"/>
+          <path d="M9 7V5a3 3 0 0 1 6 0v2"/>
+        </svg>
+        <span class="nav-badge" id="nav-shopping-badge" hidden>0</span>
+      </span>
+      <span>買い物リスト</span>
+    </button>
+  </nav>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
