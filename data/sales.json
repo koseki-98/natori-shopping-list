@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-11-29T10:44:32+09:00",
+  "updatedAt": "2026-11-30T11:51:01+09:00",
   "flyers": [
     {
       "store": "ヨークベニマル名取愛島店",
-      "title": "11/29限りのお買い得！",
+      "title": "11/30限りのお買い得！",
       "period": {
-        "from": "2026-11-29",
-        "to": "2026-11-29"
+        "from": "2026-11-30",
+        "to": "2026-11-30"
       },
-      "imageUrl": "https://image.tokubai.co.jp/images/bargain_office_leaflets/o=true/9885028.jpg?1795598389",
-      "sourceUrl": "https://tokubai.co.jp/%E3%83%A8%E3%83%BC%E3%82%AF%E3%83%99%E3%83%8B%E3%83%9E%E3%83%AB/192752/leaflets/109021571"
+      "imageUrl": "https://image.tokubai.co.jp/images/bargain_office_leaflets/o=true/9885043.jpg?1795598443",
+      "sourceUrl": "https://tokubai.co.jp/%E3%83%A8%E3%83%BC%E3%82%AF%E3%83%99%E3%83%8B%E3%83%9E%E3%83%AB/192752/leaflets/109022223"
     },
     {
       "store": "ヨークベニマル名取愛島店",
@@ -68,7 +68,7 @@
         "from": "2026-11-27",
         "to": "2026-11-30"
       },
-      "imageUrl": "https://fresco-k.com/okaidoku/12/21332_file01.pdf",
+      "imageUrl": "https://fresco-k.com/okaidoku/12/21349_file01.pdf",
       "sourceUrl": "https://fresco-k.com/flyer.html"
     },
     {
@@ -78,7 +78,7 @@
         "from": "2026-11-27",
         "to": "2026-11-30"
       },
-      "imageUrl": "https://fresco-k.com/okaidoku/20/21332_file01.pdf",
+      "imageUrl": "https://fresco-k.com/okaidoku/20/21349_file01.pdf",
       "sourceUrl": "https://fresco-k.com/flyer.html"
     }
   ]
