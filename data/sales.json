@@ -1,35 +1,55 @@
 {
-  "updatedAt": "2026-12-09T14:59:26+09:00",
+  "updatedAt": "2026-12-12T20:20:10+09:00",
   "flyers": [
     {
       "store": "ヨークベニマル名取愛島店",
-      "title": "12/9限りのお買い得！",
+      "title": "12/12限りのお買い得！",
       "period": {
-        "from": "2026-12-09",
-        "to": "2026-12-09"
+        "from": "2026-12-12",
+        "to": "2026-12-12"
       },
-      "imageUrl": "https://image.tokubai.co.jp/images/bargain_office_leaflets/o=true/9921743.jpg?1796346100",
-      "sourceUrl": "https://tokubai.co.jp/%E3%83%A8%E3%83%BC%E3%82%AF%E3%83%99%E3%83%8B%E3%83%9E%E3%83%AB/192752/leaflets/109766061"
+      "imageUrl": "https://image.tokubai.co.jp/images/bargain_office_leaflets/o=true/9934604.jpg?1796786011",
+      "sourceUrl": "https://tokubai.co.jp/%E3%83%A8%E3%83%BC%E3%82%AF%E3%83%99%E3%83%8B%E3%83%9E%E3%83%AB/192752/leaflets/109980931"
     },
     {
       "store": "ヨークベニマル名取愛島店",
-      "title": "12/7号チラシ",
+      "title": "12/12はnanacoチャージでお得！",
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-10"
+        "from": "2026-12-12",
+        "to": "2026-12-12"
       },
-      "imageUrl": "https://image.tokubai.co.jp/images/bargain_office_leaflets/o=true/9923376.jpg?1796351824",
-      "sourceUrl": "https://tokubai.co.jp/%E3%83%A8%E3%83%BC%E3%82%AF%E3%83%99%E3%83%8B%E3%83%9E%E3%83%AB/192752/leaflets/109816391"
+      "imageUrl": "https://image.tokubai.co.jp/images/bargain_office_leaflets/o=true/9934568.jpg?1796785659",
+      "sourceUrl": "https://tokubai.co.jp/%E3%83%A8%E3%83%BC%E3%82%AF%E3%83%99%E3%83%8B%E3%83%9E%E3%83%AB/192752/leaflets/109979698"
     },
     {
       "store": "ヨークベニマル名取愛島店",
-      "title": "12/7号チラシ",
+      "title": "ヨークベニマルの生鮮ギフト1割引",
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-10"
+        "from": "2026-12-11",
+        "to": "2026-12-13"
       },
-      "imageUrl": "https://image.tokubai.co.jp/images/bargain_office_leaflets/o=true/9923377.jpg?1796351823",
-      "sourceUrl": "https://tokubai.co.jp/%E3%83%A8%E3%83%BC%E3%82%AF%E3%83%99%E3%83%8B%E3%83%9E%E3%83%AB/192752/leaflets/109816419"
+      "imageUrl": "https://image.tokubai.co.jp/images/bargain_office_leaflets/o=true/9934572.jpg?1796785788",
+      "sourceUrl": "https://tokubai.co.jp/%E3%83%A8%E3%83%BC%E3%82%AF%E3%83%99%E3%83%8B%E3%83%9E%E3%83%AB/192752/leaflets/109979947"
+    },
+    {
+      "store": "ヨークベニマル名取愛島店",
+      "title": "12/11号チラシ",
+      "period": {
+        "from": "2026-12-11",
+        "to": "2026-12-14"
+      },
+      "imageUrl": "https://image.tokubai.co.jp/images/bargain_office_leaflets/o=true/9934674.jpg?1796786980",
+      "sourceUrl": "https://tokubai.co.jp/%E3%83%A8%E3%83%BC%E3%82%AF%E3%83%99%E3%83%8B%E3%83%9E%E3%83%AB/192752/leaflets/109988939"
+    },
+    {
+      "store": "ヨークベニマル名取愛島店",
+      "title": "12/11号チラシ",
+      "period": {
+        "from": "2026-12-11",
+        "to": "2026-12-14"
+      },
+      "imageUrl": "https://image.tokubai.co.jp/images/bargain_office_leaflets/o=true/9934675.jpg?1796786977",
+      "sourceUrl": "https://tokubai.co.jp/%E3%83%A8%E3%83%BC%E3%82%AF%E3%83%99%E3%83%8B%E3%83%9E%E3%83%AB/192752/leaflets/109989012"
     },
     {
       "store": "ヨークベニマル名取愛島店",
@@ -40,6 +60,16 @@
       },
       "imageUrl": "https://image.tokubai.co.jp/images/bargain_office_leaflets/o=true/9906902.jpg?1795772514",
       "sourceUrl": "https://tokubai.co.jp/%E3%83%A8%E3%83%BC%E3%82%AF%E3%83%99%E3%83%8B%E3%83%9E%E3%83%AB/192752/leaflets/109451425"
+    },
+    {
+      "store": "ヨークベニマル名取愛島店",
+      "title": "12/13限りのお買い得！",
+      "period": {
+        "from": "2026-12-13",
+        "to": "2026-12-13"
+      },
+      "imageUrl": "https://image.tokubai.co.jp/images/bargain_office_leaflets/o=true/9934630.jpg?1796786626",
+      "sourceUrl": "https://tokubai.co.jp/%E3%83%A8%E3%83%BC%E3%82%AF%E3%83%99%E3%83%8B%E3%83%9E%E3%83%AB/192752/leaflets/109981195"
     },
     {
       "store": "ドラッグストアモリ名取愛島店",
@@ -62,23 +92,43 @@
       "sourceUrl": "https://tokubai.co.jp/%E3%83%89%E3%83%A9%E3%83%83%E3%82%B0%E3%82%B9%E3%83%88%E3%82%A2%E3%83%A2%E3%83%AA/230239/leaflets/109711711"
     },
     {
-      "store": "フレスコキクチ岩沼西店",
-      "title": "WEBチラシ（12月7日(月)から12月11日(金)まで）",
+      "store": "ドラッグストアモリ名取愛島店",
+      "title": "2026年12月13日〜19日までのチラシ",
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-11"
+        "from": "2026-12-13",
+        "to": "2026-12-19"
       },
-      "imageUrl": "https://fresco-k.com/okaidoku/12/21404_file01.pdf",
+      "imageUrl": "https://image.tokubai.co.jp/images/bargain_office_leaflets/o=true/9943023.jpg?1796878155",
+      "sourceUrl": "https://tokubai.co.jp/%E3%83%89%E3%83%A9%E3%83%83%E3%82%B0%E3%82%B9%E3%83%88%E3%82%A2%E3%83%A2%E3%83%AA/230239/leaflets/110064125"
+    },
+    {
+      "store": "ドラッグストアモリ名取愛島店",
+      "title": "2026年12月13日〜19日までのチラシ",
+      "period": {
+        "from": "2026-12-13",
+        "to": "2026-12-19"
+      },
+      "imageUrl": "https://image.tokubai.co.jp/images/bargain_office_leaflets/o=true/9943024.jpg?1796878155",
+      "sourceUrl": "https://tokubai.co.jp/%E3%83%89%E3%83%A9%E3%83%83%E3%82%B0%E3%82%B9%E3%83%88%E3%82%A2%E3%83%A2%E3%83%AA/230239/leaflets/110064103"
+    },
+    {
+      "store": "フレスコキクチ岩沼西店",
+      "title": "WEBチラシ（12月11日(金)から12月15日(火)まで）",
+      "period": {
+        "from": "2026-12-11",
+        "to": "2026-12-15"
+      },
+      "imageUrl": "https://fresco-k.com/okaidoku/12/21410_file01.pdf",
       "sourceUrl": "https://fresco-k.com/flyer.html"
     },
     {
       "store": "フレスコキクチ岩沼東店",
-      "title": "WEBチラシ（12月7日(月)から12月11日(金)まで）",
+      "title": "WEBチラシ（12月11日(金)から12月15日(火)まで）",
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-11"
+        "from": "2026-12-11",
+        "to": "2026-12-15"
       },
-      "imageUrl": "https://fresco-k.com/okaidoku/20/21404_file01.pdf",
+      "imageUrl": "https://fresco-k.com/okaidoku/20/21410_file01.pdf",
       "sourceUrl": "https://fresco-k.com/flyer.html"
     }
   ]
